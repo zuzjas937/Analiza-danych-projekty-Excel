@@ -11,9 +11,9 @@ Struktura: 20 produktów ("prod_01", "prod_02",..., "prod_20") przypisanych do 5
 Generowanie danych: dane fikcyjne przygotowane w skrypcie **R**
 
 ##Przygotowanie danych w **Excelu**
-**'profit'** - zysk jednostkowy, liczony jako różnica kosztu i ceny produktu (unit_price-unit_cost)
-**'margin'** - marża jednostkowa, liczona jako stosunek zysku do ceny (profit/unit_price)
-**'total profit'** - zysk całkowity (amount*total_profit)
+**'profit'** - zysk jednostkowy, liczony jako różnica kosztu i ceny produktu (unit_price-unit_cost),
+**'margin'** - marża jednostkowa, liczona jako stosunek zysku do ceny (profit/unit_price),
+**'total profit'** - zysk całkowity (amount*total_profit).
 
 ##Główne wnioski
 
@@ -22,8 +22,19 @@ Generowanie danych: dane fikcyjne przygotowane w skrypcie **R**
 * **Sezonowość miesięczna:** w ujęciu miesięcznym zysk całkowity utrzymuje się w przedziale 1,77-2,06mln. Najbardziej zyskownym miesiącem okazał się maj oraz kwiecień (ok. 2,06 i 2,04 mln zł). Najniższy zysk całkowity wykazał luty (ok. 1,77 mln zł).
 
 ##Zrzuty ekranu
+* *Ranking poszczególnych produktów według zysku i liczby sprzedanych sztuk (total profit, amount).*
+<img width="540" height="551" alt="image" src="https://github.com/user-attachments/assets/6b3e14c8-a736-4f40-ad91-c9958967ef89" />
+* *Ranking poszczególnych kategorii według zysku i liczby sprzedanych sztuk (total profit, amount).*
+  <img width="513" height="232" alt="image" src="https://github.com/user-attachments/assets/d9421fd5-d910-4092-a785-b591dda0df53" />
+* *Zyski całkowity w ujęciu miesięcznym (total profit).*
+<img width="1051" height="448" alt="image" src="https://github.com/user-attachments/assets/715b9f07-e883-46ee-a578-bc46cfaa45a8" />
 
-<img width="622" height="553" alt="image" src="https://github.com/user-attachments/assets/918ece7e-6fbe-498f-a3c2-8a433e2eced7" />
+##Repozytorium
+* 'sprzedaz_2026.R' - skrypt generujący sztuczną bazę danych,
+* 'sprzedaz_2026.csv' - plik źródłowy aktualizowany z R,
+* 'sprzedaz_2026.xlsx' - plik w Excelu z tabelami przestawnymi i wykresem.
+
+
 
 
 
